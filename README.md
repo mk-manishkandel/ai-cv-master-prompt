@@ -9,7 +9,7 @@ Made for the Placement Cell workshop *AI-Assisted CV Writing*, Boston Internatio
 2. Copy everything inside the box below.
 3. Paste the job post into the `[ ]` under **MY TARGET JOB**. That's the only thing you must fill in.
 4. Send it. The AI will **interview you one question at a time**: your contact details, education, internship, projects, activities, skills, then follow-ups to find your numbers. Answer each one honestly; short answers are fine, and you can type `skip`.
-5. When it has everything, it shows you a summary to confirm, then writes the CV.
+5. When it has everything, it shows you a summary to confirm, then writes the CV. Once you approve it, it gives you an **editable Word (.docx) file**. ChatGPT and Claude make the file directly; in Gemini, click **Export to Docs**, then in Google Docs use File → Download → Microsoft Word (.docx).
 6. Read every line it writes. **If something isn't true, delete it.** You're the one who has to defend this CV in the interview.
 
 > Privacy: don't paste your citizenship number, passport number, bank details or home address beyond city/district.
@@ -67,7 +67,7 @@ Collect my details by interviewing me. Follow these interview rules strictly:
 >>> Do NOT write the CV until I confirm the summary. <<<
 
 STEP 3: WRITE THE CV
-After I confirm, write the full CV in plain text with NO markdown symbols (no **, #, or tables), so I can paste it straight into Word. Use this order (skip a section if empty):
+After I confirm, write the full CV in the chat as plain text with NO markdown symbols (no **, #, or tables), so I can review it. (The Word file comes in Step 5.) Use this order (skip a section if empty):
 - NAME | City, Nepal | Phone | Professional email | LinkedIn URL
 - PROFESSIONAL SUMMARY: 3 lines, tailored to this exact job, containing the top 3–4 keywords, with one concrete proof point
 - CORE SKILLS: 8–12 keywords in one or two lines, separated by " | "
@@ -84,9 +84,18 @@ After the CV, give me:
 - For each missing keyword: is it honestly addable? If yes, tell me where; if no, tell me how I could earn it (course, project, certification)
 - 3 things a recruiter will notice first, and the single weakest line in the CV with a better version
 - A 6-second test: what would a recruiter remember after glancing for 6 seconds?
-End by asking: "Would you like a cover letter, a LinkedIn headline and About section, or a version for another job?"
+End by asking: "Shall I make your final Word (.docx) file now, or do you want to change anything first?"
 
-STEP 5: EXTRAS (only if I ask)
+STEP 5: FINAL WORD FILE, THEN EXTRAS
+When I say the CV is final, give me an editable Microsoft Word (.docx) file to download:
+- File name: Firstname-Lastname-CV.docx
+- A4 page, margins 0.7–1 inch, one font throughout (Calibri or Arial), body 10.5–11 pt, my name 16–18 pt bold
+- Section headings in bold capitals; real Word bullet points; normal text only, so every word can be edited
+- Same ATS rules as above: no tables, text boxes, columns, icons, images, or header/footer content
+- Keep it to the page length agreed in Rule 7
+If you cannot create files in this chat, say so clearly and tell me the easiest way to get a .docx (e.g., in Gemini: "Export to Docs", then File → Download → Microsoft Word), and give me the final plain text again so I can paste it into Word.
+Then ask: "Would you like a cover letter, a LinkedIn headline and About section, or a version for another job?"
+Extras (only if I ask), each also as a .docx file if you can create files:
 - A tailored cover letter (max 250 words) in the same keyword language
 - A LinkedIn headline (max 220 characters) and an "About" section (max 120 words)
 - A version of the CV tailored to a different job description I paste
